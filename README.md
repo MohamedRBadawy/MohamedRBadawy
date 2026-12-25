@@ -2,7 +2,7 @@
 
 I find the manual work slowing an operation down and build the system that replaces it, alone, from start to finish.
 
-I didn't start in tech. At my current company I started in client support, where part of the job was preparing deals and working out their prices by hand, about 5 hours a day per person. I used AI to write the formulas and the helper sheets, turned that work into a few clicks, and the whole team adopted it. Since then I've moved through testing and technical support, connecting business apps, setting up an inventory system, building dashboards, setting up a full helpdesk, and now building whole applications by directing AI coding agents. I work fully remote from Cairo for a multi-country manufacturing business.
+I didn't start in tech. At my current company I started in client support, where part of the job was preparing deals and working out their prices by hand, about 5 hours a day per person. I used AI to write the formulas and the helper sheets, turned that work into a few clicks, and the whole team adopted it. Since then I've moved through testing and technical support, connecting business apps, setting up an inventory system, building dashboards, setting up a full helpdesk, and now building whole applications by directing AI coding agents. I work fully remote from Cairo for a European company.
 
 **What I'm building now:** a QA assistant for my own daily operations work. I set the rules, the priorities and the tests, and AI coding agents write the code. It went from idea to daily use in 4 months, with more than 300 tested builds and more than 1,000 automated tests. With it, I completed 23 cases in 49 minutes. My target is 8 cases a minute, and I'm not there yet.
 
